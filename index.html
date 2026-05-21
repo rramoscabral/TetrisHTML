@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tetris HTML</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel">
+        <h1>Tetris HTML</h1>
+        <p>Usa as setas para mover e rodar. Espaço faz hard drop.</p>
+        <div class="stats">
+          <div><span>Pontuação</span><strong id="score">0</strong></div>
+          <div><span>Linhas</span><strong id="lines">0</strong></div>
+          <div><span>Nível</span><strong id="level">1</strong></div>
+        </div>
+        <button id="restart" type="button">Reiniciar</button>
+      </section>
+      <section class="board-wrap">
+        <canvas id="board" width="300" height="600" aria-label="Jogo de Tetris"></canvas>
+        <p id="status" class="status">Em jogo</p>
+      </section>
+    </main>
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
